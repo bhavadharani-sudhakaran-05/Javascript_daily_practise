@@ -1,0 +1,48 @@
+//Problem 1 - Write a program to check whether a number is positive, negative, or zero.
+
+// let a = -5;
+// if (a > 0) {
+//     console.log("a is positive");
+// } else if (a < 0) {
+//     console.log("a is negative");
+// } else {
+//     console.log("a is zero");
+// }
+
+//Problem 2 — Largest of Two Numbers
+
+// let a = 10;
+// let b = 20;
+// if (a > b) {
+//     console.log("a is greater than b");
+// } else {
+//     console.log("b is greater than a");
+// }
+
+//problem 3 - Largest of three numbers
+
+// let a = 10;
+// let b = 30;
+// let c = 30;
+// if (a > b && a > c) {
+//     console.log("a is greater");
+// } else if (b > a && b > c) {
+//     console.log("b is greater");
+// } else {
+//     console.log("c is greater");
+// }
+
+//problem 4 - check num is divisible by 5
+
+// let a = 53;
+// if (a % 5 == 0) {
+//     console.log("given num is divisible by 5");
+// } else {
+//     console.log("given num is not divisible by 5");
+// }
+
+//problem 5 -  sum of 2 numbers
+
+let a = 10;
+let b = 20;
+console.log("Sum of 2 numbers : " + (a + b));
