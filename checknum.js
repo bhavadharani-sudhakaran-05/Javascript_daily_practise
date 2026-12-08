@@ -71,15 +71,31 @@
 
 
 //problem 8 - prime number
-let num = 72;
-let count = 0;
-for (let i = 1; i <= num; i++) {
-    if (num % i === 0) {
-        count++;
-    }
+// let num = 72;
+// let count = 0;
+// for (let i = 1; i <= num; i++) {
+//     if (num % i === 0) {
+//         count++;
+//     }
+// }
+// if (count === 2) {
+//     console.log("Prime");
+// } else {
+//     console.log("Not Prime");
+// }
+
+
+//problem 8-palindrome
+let num = 1221;
+let a = num;
+let temp = 0;
+while (a > 0) {
+    let d = a % 10;
+    temp = temp * 10 + d;
+    a = Math.floor(a / 10);
 }
-if (count === 2) {
-    console.log("Prime");
+if (num === temp) {
+    console.log("Yes");
 } else {
-    console.log("Not Prime");
+    console.log("No");
 }
