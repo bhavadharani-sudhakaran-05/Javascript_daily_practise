@@ -43,6 +43,17 @@
 
 //problem 5 -  sum of 2 numbers
 
-let a = 10;
-let b = 20;
-console.log("Sum of 2 numbers : " + (a + b));
+// let a = 10;
+// let b = 20;
+// console.log("Sum of 2 numbers : " + (a + b));
+
+
+//problem 6 - reverse a number
+let a = 1221;
+let temp = 0;
+while (a > 0) {
+    let d = a % 10;
+    temp = temp * 10 + d;
+    a = Math.floor(a / 10);
+}
+console.log("Reverse num " + temp);
