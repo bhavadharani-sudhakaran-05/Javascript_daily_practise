@@ -60,11 +60,26 @@
 
 
 //problem 7 - count vowels
-let a = "bhavadharani";
+// let a = "bhavadharani";
+// let count = 0;
+// for (let i = 0; i < a.length; i++) {
+//     if ((a.charAt(i) == 'a') || (a.charAt(i) == 'e') || (a.charAt(i) == 'i') || (a.charAt(i) == 'o') || (a.charAt(i) == 'e')) {
+//         count++;
+//     }
+// }
+// console.log(count);
+
+
+//problem 8 - prime number
+let num = 72;
 let count = 0;
-for (let i = 0; i < a.length; i++) {
-    if ((a.charAt(i) == 'a') || (a.charAt(i) == 'e') || (a.charAt(i) == 'i') || (a.charAt(i) == 'o') || (a.charAt(i) == 'e')) {
+for (let i = 1; i <= num; i++) {
+    if (num % i === 0) {
         count++;
     }
 }
-console.log(count);
+if (count === 2) {
+    console.log("Prime");
+} else {
+    console.log("Not Prime");
+}
