@@ -49,11 +49,22 @@
 
 
 //problem 6 - reverse a number
-let a = 1221;
-let temp = 0;
-while (a > 0) {
-    let d = a % 10;
-    temp = temp * 10 + d;
-    a = Math.floor(a / 10);
+// let a = 1221;
+// let temp = 0;
+// while (a > 0) {
+//     let d = a % 10;
+//     temp = temp * 10 + d;
+//     a = Math.floor(a / 10);
+// }
+// console.log("Reverse num " + temp);
+
+
+//problem 7 - count vowels
+let a = "bhavadharani";
+let count = 0;
+for (let i = 0; i < a.length; i++) {
+    if ((a.charAt(i) == 'a') || (a.charAt(i) == 'e') || (a.charAt(i) == 'i') || (a.charAt(i) == 'o') || (a.charAt(i) == 'e')) {
+        count++;
+    }
 }
-console.log("Reverse num " + temp);
+console.log(count);
