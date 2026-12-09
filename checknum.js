@@ -131,6 +131,24 @@
 
 
 //problme 11 
-const arr = [1, 2, 3, 3, 4, 5, 6, 6];
-const uniquear = [...new Set(arr)];
-console.log(uniquear);
+// const arr = [1, 2, 3, 3, 4, 5, 6, 6];
+// const uniquear = [...new Set(arr)];
+// console.log(uniquear);
+
+
+//problem 12
+let str = "bhavadharani";
+let found = false;
+for (let i = 0; i < str.length - 1; i++) {
+    found = false;
+    for (let j = i + 1; j < str.length; j++) {
+        if (str.charAt(i) == str.charAt(j)) {
+            found = true;
+            break;
+        }
+    }
+    if (!found) {
+        console.log(str.charAt(i));
+        return;
+    }
+}
