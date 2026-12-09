@@ -179,12 +179,24 @@
 
 
 //problem 14
-let arr = [1, 2, 3, 4, 5, 6, 7];
-let n = 3;
-let diff = arr.length - n;
-for (let i = diff; i < arr.length; i++) {
-    console.log(arr[i] + " ");
+// let arr = [1, 2, 3, 4, 5, 6, 7];
+// let n = 3;
+// let diff = arr.length - n;
+// for (let i = diff; i < arr.length; i++) {
+//     console.log(arr[i] + " ");
+// }
+// for (let i = 0; i < diff; i++) {
+//     console.log(arr[i] + " ");
+// }
+
+
+//problem 15
+let arr = [1, 2, 3, 5, 6, 7];
+let sum = 0;
+for (let i = 0; i < arr.length; i++) {
+    sum += arr[i];
 }
-for (let i = 0; i < diff; i++) {
-    console.log(arr[i] + " ");
-}
+let n = arr.length + 1;
+let total = n * (n + 1) / 2;
+let res = total - sum;
+console.log(res);
