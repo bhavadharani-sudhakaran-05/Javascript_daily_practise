@@ -158,20 +158,33 @@
 
 //problem 13 - check 2 strings are anagram
 
-let s = "listen";
-let sb = "silent";
-let char = s.split("");
-let cha = sb.split("");
-char.sort();
-cha.sort();
-if (char.length != cha.length) {
-    console.log("No");
-    return;
+// let s = "listen";
+// let sb = "silent";
+// let char = s.split("");
+// let cha = sb.split("");
+// char.sort();
+// cha.sort();
+// if (char.length != cha.length) {
+//     console.log("No");
+//     return;
+// }
+// for (let i = 0; i < char.length; i++) {
+//     if (char[i] != cha[i]) {
+//         console.log("not");
+//         return;
+//     }
+// }
+// console.log("Yes");
+
+
+
+//problem 14
+let arr = [1, 2, 3, 4, 5, 6, 7];
+let n = 3;
+let diff = arr.length - n;
+for (let i = diff; i < arr.length; i++) {
+    console.log(arr[i] + " ");
 }
-for (let i = 0; i < char.length; i++) {
-    if (char[i] != cha[i]) {
-        console.log("not");
-        return;
-    }
+for (let i = 0; i < diff; i++) {
+    console.log(arr[i] + " ");
 }
-console.log("Yes");
