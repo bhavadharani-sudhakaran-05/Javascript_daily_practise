@@ -16,6 +16,6 @@ console.log(res);
 //array function
 let arr = (a, b) => {
     return a + b;
-}
+} 
 let ress = arr(10, 40);
 console.log(ress);

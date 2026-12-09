@@ -86,16 +86,30 @@
 
 
 //problem 8-palindrome
-let num = 1221;
-let a = num;
-let temp = 0;
-while (a > 0) {
-    let d = a % 10;
-    temp = temp * 10 + d;
-    a = Math.floor(a / 10);
+// let num = 1221;
+// let a = num;
+// let temp = 0;
+// while (a > 0) {
+//     let d = a % 10;
+//     temp = temp * 10 + d;
+//     a = Math.floor(a / 10);
+// }
+// if (num === temp) {
+//     console.log("Yes");
+// } else {
+//     console.log("No");
+// }
+
+
+//problem 9 - occurence of each char in a string
+
+const str = "Hello world";
+const count = {};
+for (let c of str) {
+    if (count[c]) {
+        count[c]++;
+    } else {
+        count[c] = 1;
+    }
 }
-if (num === temp) {
-    console.log("Yes");
-} else {
-    console.log("No");
-}
+console.log(count);
