@@ -137,18 +137,41 @@
 
 
 //problem 12
-let str = "bhavadharani";
-let found = false;
-for (let i = 0; i < str.length - 1; i++) {
-    found = false;
-    for (let j = i + 1; j < str.length; j++) {
-        if (str.charAt(i) == str.charAt(j)) {
-            found = true;
-            break;
-        }
-    }
-    if (!found) {
-        console.log(str.charAt(i));
+// let str = "bhavadharani";
+// let found = false;
+// for (let i = 0; i < str.length - 1; i++) {
+//     found = false;
+//     for (let j = i + 1; j < str.length; j++) {
+//         if (str.charAt(i) == str.charAt(j)) {
+//             found = true;
+//             break;
+//         }
+//     }
+//     if (!found) {
+//         console.log(str.charAt(i));
+//         return;
+//     }
+// }
+
+
+
+
+//problem 13 - check 2 strings are anagram
+
+let s = "listen";
+let sb = "silent";
+let char = s.split("");
+let cha = sb.split("");
+char.sort();
+cha.sort();
+if (char.length != cha.length) {
+    console.log("No");
+    return;
+}
+for (let i = 0; i < char.length; i++) {
+    if (char[i] != cha[i]) {
+        console.log("not");
         return;
     }
 }
+console.log("Yes");
