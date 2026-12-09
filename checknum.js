@@ -103,13 +103,27 @@
 
 //problem 9 - occurence of each char in a string
 
-const str = "Hello world";
-const count = {};
-for (let c of str) {
-    if (count[c]) {
-        count[c]++;
-    } else {
-        count[c] = 1;
+// const str = "Hello world";
+// const count = {};
+// for (let c of str) {
+//     if (count[c]) {
+//         count[c]++;
+//     } else {
+//         count[c] = 1;
+//     }
+// }
+// console.log(count);
+
+
+//problem 10 - find longest word in a string
+
+const str = "I am bhavadharani from it depart";
+const words = str.split(" ");
+let a = 0;
+for (let w of words) {
+    let n = w.length;
+    if (n > a) {
+        a = n;
     }
 }
-console.log(count);
+console.log(a);
