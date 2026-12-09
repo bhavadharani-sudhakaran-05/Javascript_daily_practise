@@ -117,13 +117,20 @@
 
 //problem 10 - find longest word in a string
 
-const str = "I am bhavadharani from it depart";
-const words = str.split(" ");
-let a = 0;
-for (let w of words) {
-    let n = w.length;
-    if (n > a) {
-        a = n;
-    }
-}
-console.log(a);
+// const str = "I am bhavadharani from it depart";
+// const words = str.split(" ");
+// let a = 0;
+// for (let w of words) {
+//     let n = w.length;
+//     if (n > a) {
+//         a = n;
+//     }
+// }
+// console.log(a);
+
+
+
+//problme 11 
+const arr = [1, 2, 3, 3, 4, 5, 6, 6];
+const uniquear = [...new Set(arr)];
+console.log(uniquear);
