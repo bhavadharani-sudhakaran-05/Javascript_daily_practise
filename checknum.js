@@ -191,12 +191,25 @@
 
 
 //problem 15
-let arr = [1, 2, 3, 5, 6, 7];
-let sum = 0;
+// let arr = [1, 2, 3, 5, 6, 7];
+// let sum = 0;
+// for (let i = 0; i < arr.length; i++) {
+//     sum += arr[i];
+// }
+// let n = arr.length + 1;
+// let total = n * (n + 1) / 2;
+// let res = total - sum;
+// console.log(res);
+
+
+
+//problem 16
+let arr = [1, 2, 3, 4, 5, 6];
+let ar = [23, 34, 5, 4, 52, 67];
 for (let i = 0; i < arr.length; i++) {
-    sum += arr[i];
+    for (let j = 0; j < ar.length; j++) {
+        if (arr[i] == ar[j]) {
+            console.log(arr[i] + "");
+        }
+    }
 }
-let n = arr.length + 1;
-let total = n * (n + 1) / 2;
-let res = total - sum;
-console.log(res);
