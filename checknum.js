@@ -203,13 +203,29 @@
 
 
 
-//problem 16
-let arr = [1, 2, 3, 4, 5, 6];
-let ar = [23, 34, 5, 4, 52, 67];
-for (let i = 0; i < arr.length; i++) {
-    for (let j = 0; j < ar.length; j++) {
-        if (arr[i] == ar[j]) {
-            console.log(arr[i] + "");
+// //problem 16
+// let arr = [1, 2, 3, 4, 5, 6];
+// let ar = [23, 34, 5, 4, 52, 67];
+// for (let i = 0; i < arr.length; i++) {
+//     for (let j = 0; j < ar.length; j++) {
+//         if (arr[i] == ar[j]) {
+//             console.log(arr[i] + "");
+//         }
+//     }
+// }
+
+// problem 17
+
+function intToRoman(num) {
+    let values = [1000, 900, 500, 400, 100, 90, 50, 40, 10, 9, 5, 4, 1];
+    let symbols = ["M", "CM", "D", "CD", "C", "XC", "L", "XL", "X", "IX", "V", "IV", "I"];
+    let result = "";
+    for (let i = 0; i < values.length; i++) {
+        while (num >= values[i]) {
+            result += symbols[i];
+            num -= values[i];
         }
     }
+    return result;
 }
+console.log(intToRoman(3749));
