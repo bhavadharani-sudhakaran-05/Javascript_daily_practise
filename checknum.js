@@ -233,21 +233,44 @@
 
 
 //problem 18
-let arr = [0, 1, 0, 3, 12];
+// let arr = [0, 1, 0, 3, 12];
 
-let result = [];
-let count = 0;
+// let result = [];
+// let count = 0;
+
+// for (let i = 0; i < arr.length; i++) {
+//     if (arr[i] !== 0) {
+//         result.push(arr[i]);
+//     } else {
+//         count++;
+//     }
+// }
+
+// for (let i = 0; i < count; i++) {
+//     result.push(0);
+// }
+
+// console.log(result);
+
+
+
+
+
+//problem 19
+
+let arr = [16, 17, 4, 3, 5, 2];
 
 for (let i = 0; i < arr.length; i++) {
-    if (arr[i] !== 0) {
-        result.push(arr[i]);
-    } else {
-        count++;
+    let isLeader = true;
+
+    for (let j = i + 1; j < arr.length; j++) {
+        if (arr[i] <= arr[j]) {
+            isLeader = false;
+            break;
+        }
+    }
+
+    if (isLeader) {
+        console.log(arr[i]);
     }
 }
-
-for (let i = 0; i < count; i++) {
-    result.push(0);
-}
-
-console.log(result);
