@@ -216,16 +216,38 @@
 
 // problem 17
 
-function intToRoman(num) {
-    let values = [1000, 900, 500, 400, 100, 90, 50, 40, 10, 9, 5, 4, 1];
-    let symbols = ["M", "CM", "D", "CD", "C", "XC", "L", "XL", "X", "IX", "V", "IV", "I"];
-    let result = "";
-    for (let i = 0; i < values.length; i++) {
-        while (num >= values[i]) {
-            result += symbols[i];
-            num -= values[i];
-        }
+// function intToRoman(num) {
+//     let values = [1000, 900, 500, 400, 100, 90, 50, 40, 10, 9, 5, 4, 1];
+//     let symbols = ["M", "CM", "D", "CD", "C", "XC", "L", "XL", "X", "IX", "V", "IV", "I"];
+//     let result = "";
+//     for (let i = 0; i < values.length; i++) {
+//         while (num >= values[i]) {
+//             result += symbols[i];
+//             num -= values[i];
+//         }
+//     }
+//     return result;
+// }
+// console.log(intToRoman(3749));
+
+
+
+//problem 18
+let arr = [0, 1, 0, 3, 12];
+
+let result = [];
+let count = 0;
+
+for (let i = 0; i < arr.length; i++) {
+    if (arr[i] !== 0) {
+        result.push(arr[i]);
+    } else {
+        count++;
     }
-    return result;
 }
-console.log(intToRoman(3749));
+
+for (let i = 0; i < count; i++) {
+    result.push(0);
+}
+
+console.log(result);
