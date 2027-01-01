@@ -20,6 +20,11 @@
 // const fu = arry.forEach((n) => n % 2 == 0 ? console.log(n) : "");
 
 //5.some method
-const arr = [1, 3, 4, 2, 5, 6];
-const s = arr.some((n) => n > 5);
-console.log(s);
+// const arr = [1, 3, 4, 2, 5, 6];
+// const s = arr.some((n) => n > 5);
+// console.log(s);
+
+//6.every method
+const arr = [1, 2, 3, 34, 32, 78, 4];
+const a = arr.every((bh) => bh < 25);
+console.log(a);
