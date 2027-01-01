@@ -31,5 +31,11 @@
 
 
 //7.find method
-const fruits = ["Apple", "Mango", "Orange"];
-console.log(fruits.includes("Mango"));
+// const fruits = ["Apple", "Mango", "Orange"];
+// console.log(fruits.includes("Mango"));
+
+
+//8.sort method
+const abh = [12, 32, 43, 67, 42, 2, 1];
+const a = abh.sort((a, b) => (b - a));
+console.log(a);
