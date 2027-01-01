@@ -16,5 +16,10 @@
 // console.log(b);
 
 //4.foreach method
-const arry = [21, 22, 54, 75];
-const fu = arry.forEach((n) => n % 2 == 0 ? console.log(n) : "");
+// const arry = [21, 22, 54, 75];
+// const fu = arry.forEach((n) => n % 2 == 0 ? console.log(n) : "");
+
+//5.some method
+const arr = [1, 3, 4, 2, 5, 6];
+const s = arr.some((n) => n > 5);
+console.log(s);
