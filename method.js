@@ -9,8 +9,12 @@
 // console.log(a);
 
 // 3.reduce method
-const bh = [1, 2, 3, 4, 5, 6];
-const b = bh.reduce((tot, a) => {
-    return tot + a;
-}, 0);
-console.log(b);
+// const bh = [1, 2, 3, 4, 5, 6];
+// const b = bh.reduce((tot, a) => {
+//     return tot + a;
+// }, 0);
+// console.log(b);
+
+//4.foreach method
+const arry = [21, 22, 54, 75];
+const fu = arry.forEach((n) => n % 2 == 0 ? console.log(n) : "");
