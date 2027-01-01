@@ -25,6 +25,11 @@
 // console.log(s);
 
 //6.every method
-const arr = [1, 2, 3, 34, 32, 78, 4];
-const a = arr.every((bh) => bh < 25);
-console.log(a);
+// const arr = [1, 2, 3, 34, 32, 78, 4];
+// const a = arr.every((bh) => bh < 25);
+// console.log(a);
+
+
+//7.find method
+const fruits = ["Apple", "Mango", "Orange"];
+console.log(fruits.includes("Mango"));
